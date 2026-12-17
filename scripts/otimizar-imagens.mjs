@@ -30,7 +30,7 @@ const fotos = {
 // (padrão TSE, 161×225) enviada pelo responsável pelo projeto: ampliada com lanczos + nitidez leve.
 const retratos = [
   { arquivo: "matheus-sp.png", nome: "matheus-marum", recorte: { left: 82, top: 82, width: 476, height: 595 } },
-  { arquivo: "nykison-fundacaobeta.jpeg", nome: "nykison-linhares", recorte: { left: 290, top: 380, width: 520, height: 650 } },
+  { arquivo: "nykison-fundacaobeta.jpeg", nome: "nykson-marques", recorte: { left: 290, top: 380, width: 520, height: 650 } },
   { arquivo: "osmar-pereiras.jpeg", nome: "osmar-pasqualino", recorte: { left: 106, top: 0, width: 470, height: 588 } },
   { arquivo: "quevedo-tse.jpg", nome: "quevedo", recorte: { left: 0, top: 0, width: 161, height: 201 }, ampliar: true },
   { arquivo: "tvs-laranjal.jpg", nome: "berto-filho", recorte: { left: 130, top: 0, width: 400, height: 500 } },

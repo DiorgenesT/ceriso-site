@@ -84,7 +84,7 @@ export const diretoria: { mandato: string; membros: Dirigente[] } = {
     { nome: "Osmar Pasqualino Rodrigues Ramos Júnior", cargo: "Vice-presidente", municipio: "Pereiras", foto: "/img/diretoria/osmar-pasqualino.webp" },
     { nome: "Antônio Valdecir Berto Filho", cargo: "Vice-presidente de Controle de Obras, Projetos e Convênios", municipio: "Laranjal Paulista", foto: "/img/diretoria/berto-filho.webp" },
     { nome: "Mário Pires de Oliveira Filho", cargo: "Vice-presidente de Assuntos Intermunicipais e Comitê da Bacia", municipio: "Ibiúna", foto: "/img/diretoria/mario-pires.webp" },
-    { nome: "Nykson Marques", cargo: "Secretário Executivo", municipio: "CERISO", foto: "/img/diretoria/nykison-linhares.webp" },
+    { nome: "Nykson Marques", cargo: "Secretário Executivo", municipio: "CERISO", foto: "/img/diretoria/nykson-marques.webp" },
   ],
 };
 

@@ -1,10 +1,12 @@
 import { ArrowUpRight, FolderOpen } from "lucide-react";
 import clsx from "clsx";
+import Link from "next/link";
 import type { Acervo } from "@/content/transparencia";
 
 export function CartaoAcervo({ item, escuro }: { item: Acervo; escuro?: boolean }) {
+  const externo = /^https?:/.test(item.href);
   return (
-    <a href={item.href} target="_blank" rel="noopener noreferrer"
+    <Link href={item.href} {...(externo ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className={clsx(
         "group relative flex min-h-48 flex-col gap-12 overflow-hidden rounded-3xl p-7 transition-colors duration-500",
         escuro ? "bg-corrente text-papel hover:bg-rio hover:text-abismo" : "border border-linha bg-papel hover:border-tinta hover:bg-tinta hover:text-papel",
@@ -17,7 +19,7 @@ export function CartaoAcervo({ item, escuro }: { item: Acervo; escuro?: boolean 
         <h3 className="text-xl font-semibold tracking-tight">{item.titulo}</h3>
         <p className="mt-1.5 text-sm opacity-65">{item.texto}</p>
       </div>
-      <span className="sr-only">(abre em nova aba)</span>
-    </a>
+      {externo && <span className="sr-only">(abre em nova aba)</span>}
+    </Link>
   );
 }

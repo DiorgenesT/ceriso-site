@@ -7,7 +7,7 @@ export const formatarReais = (valor: number | null | undefined, compacto = false
     : valor.toLocaleString("pt-BR", {
         style: "currency",
         currency: "BRL",
-        ...(compacto ? { notation: "compact", maximumFractionDigits: 1 } : { maximumFractionDigits: 0 }),
+        ...(compacto ? { notation: "compact", minimumFractionDigits: 0, maximumFractionDigits: 1 } : { maximumFractionDigits: 0 }),
       });
 
 const cores: Record<string, string> = {
